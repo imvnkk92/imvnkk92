@@ -23,4 +23,4 @@ Lab de détection d'intrusion — Splunk, Active Directory, simulation d'attaque
 - AWS Certified Cloud Practitioner (CLF-C02)
 
 ## Contact
-📍 Clichy (92) · [LinkedIn](#)
+📍 Clichy (92) · [[LindIn](#)ke](https://www.linkedin.com/in/kevin-jean-aa34a21a5/)

@@ -1,16 +1,26 @@
-## Hi there 👋
+# Kévin JEAN
 
-<!--
-**imvnkk92/imvnkk92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingénieur cloud en formation · Administrateur systèmes & réseaux · Bac+5 Cybersécurité (École IRIS, Paris)
 
-Here are some ideas to get you started:
+## Stack & outils
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Cloud** · AWS (EC2, ECR, IAM, VPC, Security Groups) · Terraform  
+**DevOps** · Docker · GitHub Actions (CI/CD)  
+**Systèmes** · Linux · Windows Server · Active Directory  
+**Réseau** · Aruba · Cisco (bases)  
+**Dev** · Node.js · TypeScript · PostgreSQL · Bash  
+
+## Projets
+
+### 🏗️ [NIVARD BTP Gestion](https://github.com/imvnkk92/nivard-btp)
+Logiciel de gestion BTP déployé sur AWS — EC2 + ECR + Docker + CI/CD GitHub Actions + Terraform.  
+Stack : Node.js · Fastify · React · PostgreSQL
+
+### 🔐 SOC Lab (privé)
+Lab de détection d'intrusion — Splunk, Active Directory, simulation d'attaques.
+
+## Certifications en cours
+- AWS Certified Cloud Practitioner (CLF-C02)
+
+## Contact
+📍 Clichy (92) · [LinkedIn](#)
